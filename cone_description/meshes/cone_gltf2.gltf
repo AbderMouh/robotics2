@@ -1,0 +1,237 @@
+{
+    "asset": {
+        "generator": "SOLIDWORKSGLTF",
+        "version": "2.0"
+    },
+    "scene": 0,
+    "scenes": [
+        {
+            "name": "Défaut",
+            "nodes": [
+                0,
+                1
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "matrix": [
+                -0.6127333446897122,
+                0.17496751626688337,
+                0.7706777644104936,
+                0.0,
+                0.32804082471675583,
+                0.9435132205602922,
+                0.046604934793390417,
+                0.0,
+                -0.7189903098265714,
+                0.2813701670030841,
+                -0.6355184997277007,
+                0.0,
+                -1.6417021998603825,
+                0.9374648786371893,
+                -1.4511073442792497,
+                1.0
+            ],
+            "camera": 0,
+            "name": "current camera"
+        },
+        {
+            "children": [
+                2
+            ],
+            "name": "cone_assembly"
+        },
+        {
+            "mesh": 0,
+            "name": "cone-1"
+        }
+    ],
+    "cameras": [
+        {
+            "type": "orthographic",
+            "orthographic": {
+                "xmag": 0.576291593309245,
+                "ymag": 0.44531623119350744,
+                "zfar": 3.110568260201881,
+                "znear": 1.8697318487438679
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "attributes": {
+                        "POSITION": 1,
+                        "NORMAL": 2
+                    },
+                    "indices": 0,
+                    "material": 0,
+                    "mode": 4
+                },
+                {
+                    "attributes": {
+                        "POSITION": 4,
+                        "NORMAL": 5
+                    },
+                    "indices": 3,
+                    "material": 1,
+                    "mode": 4
+                }
+            ]
+        }
+    ],
+    "accessors": [
+        {
+            "bufferView": 0,
+            "byteOffset": 0,
+            "componentType": 5125,
+            "count": 13911,
+            "type": "SCALAR",
+            "min": [
+                0
+            ],
+            "max": [
+                6240
+            ]
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 6241,
+            "type": "VEC3",
+            "min": [
+                -0.20499999821186066,
+                0.0,
+                -0.20499999821186066
+            ],
+            "max": [
+                0.20499999821186066,
+                0.5899999737739563,
+                0.20499999821186066
+            ]
+        },
+        {
+            "bufferView": 2,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 6241,
+            "type": "VEC3",
+            "min": [
+                -1.0,
+                -1.0,
+                -1.0
+            ],
+            "max": [
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "bufferView": 0,
+            "byteOffset": 55644,
+            "componentType": 5125,
+            "count": 945,
+            "type": "SCALAR",
+            "min": [
+                0
+            ],
+            "max": [
+                384
+            ]
+        },
+        {
+            "bufferView": 1,
+            "byteOffset": 74892,
+            "componentType": 5126,
+            "count": 385,
+            "type": "VEC3",
+            "min": [
+                -0.1525000035762787,
+                0.10999999195337296,
+                -0.15228809416294098
+            ],
+            "max": [
+                0.1525000035762787,
+                0.4155948758125305,
+                0.1524999737739563
+            ]
+        },
+        {
+            "bufferView": 2,
+            "byteOffset": 74892,
+            "componentType": 5126,
+            "count": 385,
+            "type": "VEC3",
+            "min": [
+                -0.9701424837112427,
+                0.24253562092781067,
+                -0.9701424837112427
+            ],
+            "max": [
+                0.9701424837112427,
+                0.24253562092781067,
+                0.9701424837112427
+            ]
+        }
+    ],
+    "materials": [
+        {
+            "name": "yellow high gloss plastic",
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    1.0,
+                    0.43529415130615234,
+                    0.13725490868091583,
+                    1.0
+                ],
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.15000000596046448
+            }
+        },
+        {
+            "name": "white high gloss plastic",
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.15000000596046448
+            }
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 59424,
+            "target": 34963
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 59424,
+            "byteLength": 79512,
+            "byteStride": 12,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 138936,
+            "byteLength": 79512,
+            "byteStride": 12,
+            "target": 34962
+        }
+    ],
+    "buffers": [
+        {
+            "uri": "0-1-cone-1.bin",
+            "byteLength": 218448
+        }
+    ]
+}
